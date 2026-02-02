@@ -1,8 +1,3 @@
-"""
-Collection of motivational quotes in Russian.
-Provides function to get random quotes for users.
-"""
-
 import random
 
 QUOTES = [
@@ -35,10 +30,4 @@ QUOTES = [
 
 
 def get_random_quote() -> str:
-    """
-    Get a random motivational quote.
-    
-    Returns:
-        Random quote string from the collection
-    """
     return random.choice(QUOTES)

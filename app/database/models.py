@@ -1,27 +1,13 @@
-"""
-SQLAlchemy models for the Telegram bot database.
-Defines the User table structure.
-"""
-
 from datetime import datetime
 from sqlalchemy import BigInteger, String, DateTime
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 
 class Base(DeclarativeBase):
-    """Base class for all database models"""
     pass
 
 
 class User(Base):
-    """
-    User model for storing Telegram user information.
-    
-    Attributes:
-        user_id: Telegram user ID (primary key)
-        username: Telegram username (optional)
-        registered_at: Timestamp when user was registered
-    """
     __tablename__ = "users"
     
     user_id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
